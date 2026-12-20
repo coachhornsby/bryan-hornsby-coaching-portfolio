@@ -6,7 +6,7 @@
 .sala-year{color:var(--gold-dark);margin-bottom:6px;font-size:1.05rem;letter-spacing:.04em;font-family:Oswald,Arial Narrow,sans-serif}
 .sala-card h3,.awards-block h3,.award-card h4{color:var(--navy);letter-spacing:.04em;font-family:Oswald,Arial Narrow,sans-serif}
 .sala-card h3{font-size:1.45rem;margin-bottom:8px}
-.sala-card p:last-child,.award-card p,.awards-list li{color:var(--muted);line-height:1.65}
+.sala-card p:last-child,.sala-focus,.sala-detail,.award-card p,.awards-list li{color:var(--muted);line-height:1.65}.sala-focus{margin-bottom:8px;font-weight:600;color:var(--navy)}.sala-detail{font-size:.92rem}
 .sala-close{margin-top:28px;background:var(--navy);color:var(--white);border-left:4px solid var(--gold);padding:22px 24px;line-height:1.65}
 .awards-block{margin-top:32px}
 .awards-block h3{font-size:1.45rem;margin-bottom:16px}
