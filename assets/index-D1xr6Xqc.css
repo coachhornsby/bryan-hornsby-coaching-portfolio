@@ -38,3 +38,11 @@
 .leadership-ops li{background:var(--slate);border-left:3px solid var(--steel);padding:14px 16px;color:var(--muted);line-height:1.65}
 .leadership-ops strong{color:var(--navy)}
 .footer-note{color:#d5deea;margin-top:14px;line-height:1.6;font-size:.92rem;max-width:28rem}
+
+.gallery-item-wide img{aspect-ratio:auto;height:auto;object-fit:contain;background:#e8edf3}
+.gallery-copy{display:grid;gap:4px}
+.gallery-copy strong{color:var(--navy);font-size:.95rem}
+.gallery-copy span{color:var(--muted);font-size:.86rem;font-weight:500;line-height:1.45}
+.lightbox-figure figcaption{display:grid;gap:6px}
+.lightbox-figure figcaption strong{color:var(--gold);font-family:Oswald,Arial Narrow,sans-serif;letter-spacing:.04em;font-size:1.15rem}
+.lightbox-figure figcaption span{font-weight:500}
