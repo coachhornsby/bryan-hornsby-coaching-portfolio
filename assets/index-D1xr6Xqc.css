@@ -29,6 +29,12 @@
 .multisport-card li{color:var(--muted);line-height:1.65;border-left:3px solid var(--steel);padding:2px 0 2px 12px}
 @media (width>=900px){.multisport-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
 
+.leadership-lead{color:var(--muted);max-width:46rem;margin:-8px 0 24px;line-height:1.65}
+.leadership-grid{display:grid;gap:16px}
+.leadership-card{background:var(--white);border-top:3px solid var(--navy);box-shadow:var(--shadow);padding:22px}
+.leadership-card h3{color:var(--navy);letter-spacing:.04em;font-family:Oswald,Arial Narrow,sans-serif;font-size:1.35rem;margin-bottom:12px;line-height:1.2}
+.leadership-card p{color:var(--muted);line-height:1.65}
+@media (width>=900px){.leadership-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
 .timeline-roles{gap:4px}
 .timeline-highlights{gap:8px;margin-top:10px;list-style:none;display:grid}
 .timeline-highlights li{color:var(--muted);line-height:1.55;font-size:.92rem;border-left:3px solid var(--gold);padding:2px 0 2px 12px}
