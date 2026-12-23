@@ -73,3 +73,10 @@
 .gallery-filter.is-active,.gallery-filter:hover,.gallery-filter:focus-visible{background:var(--navy);color:var(--white)}
 .gallery-more{display:flex;justify-content:center;margin-top:24px}
 .college-more{display:flex;justify-content:center;margin-top:24px}.systems-lead{color:var(--muted);max-width:46rem;margin:-8px 0 24px;line-height:1.65}.systems-grid{display:grid;gap:16px}.systems-card{background:var(--white);border-top:3px solid var(--navy);box-shadow:var(--shadow);padding:22px}.systems-role{color:var(--gold-dark);text-transform:uppercase;letter-spacing:.06em;font-size:.74rem;font-weight:700;margin-bottom:8px}.systems-card h3{color:var(--navy);letter-spacing:.04em;font-family:Oswald,Arial Narrow,sans-serif;font-size:1.28rem;margin-bottom:10px;line-height:1.2}.systems-card p{color:var(--muted);line-height:1.65}.systems-banner{margin-top:12px;color:var(--navy);font-family:Oswald,Arial Narrow,sans-serif;letter-spacing:.04em;font-weight:600}.systems-request{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}.systems-request p{color:var(--muted);line-height:1.65;max-width:46rem}.footer-download{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}.footer-bio{color:var(--white);border-color:#ffffffb3}.footer-bio:hover,.footer-bio:focus-visible{background:var(--white);color:var(--navy)}@media (width>=900px){.systems-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
+.clinics-lead{max-width:46rem;color:var(--muted);margin:-8px 0 28px;line-height:1.65}
+.clinics-grid{display:grid;gap:16px}
+.clinic-card{background:var(--white);border-top:3px solid var(--navy);box-shadow:var(--shadow);padding:22px}
+.clinic-meta{color:var(--gold-dark);margin-bottom:6px;font-size:1.05rem;letter-spacing:.04em;font-family:Oswald,Arial Narrow,sans-serif}
+.clinic-card h3{color:var(--navy);letter-spacing:.04em;font-family:Oswald,Arial Narrow,sans-serif;font-size:1.28rem;line-height:1.2}
+@media (width>=760px){.clinics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (width>=1100px){.clinics-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
