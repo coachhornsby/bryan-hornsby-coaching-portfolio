@@ -87,7 +87,7 @@
 
   .scroll-ladder:hover .scroll-ladder-label,
   .scroll-ladder:focus-within .scroll-ladder-label {
-    max-width: 118px;
+    max-width: 148px;
     margin-left: 6px;
     opacity: 1;
   }

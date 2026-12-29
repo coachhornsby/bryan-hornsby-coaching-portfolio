@@ -3,6 +3,7 @@
     { id: "top", label: "Overview" },
     { id: "leadership", label: "Program Leadership" },
     { id: "systems", label: "Systems" },
+    { id: "student-support", label: "Student Support" },
     { id: "blueprint", label: "First 90 Days" },
     { id: "philosophy", label: "Philosophy & F.A.I.T.H." },
     { id: "sala", label: "SALA" },
