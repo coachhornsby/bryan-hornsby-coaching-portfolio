@@ -126,19 +126,11 @@
   grid-template-columns: minmax(0, 1fr);
 }
 
-.student-support-lead,
-.student-support-family {
+.student-support-lead {
   color: var(--muted);
   max-width: 46rem;
+  margin: -8px 0 24px;
   line-height: 1.65;
-}
-
-.student-support-lead {
-  margin: -8px 0 16px;
-}
-
-.student-support-family {
-  margin: 0 0 24px;
 }
 
 .student-support-actions {
