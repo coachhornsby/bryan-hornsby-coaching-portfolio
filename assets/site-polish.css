@@ -206,3 +206,27 @@
   line-height: 1.35;
   overflow-wrap: break-word;
 }
+
+.hero-photo {
+  object-position: 64% 4%;
+}
+
+.hero-overlay {
+  background:
+    linear-gradient(#07152659 0%, #07152699 38%, #071526eb 100%),
+    linear-gradient(90deg, #071526a3 0%, #07152640 52%, #07152666 100%);
+}
+
+@media (width <= 1039px) {
+  .hero-photo {
+    object-position: 70% 0%;
+    height: 360px;
+  }
+}
+
+@media (width <= 759px) {
+  .hero-photo {
+    object-position: 72% 0%;
+    height: 320px;
+  }
+}
