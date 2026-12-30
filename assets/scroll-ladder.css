@@ -1,0 +1,111 @@
+.scroll-ladder {
+  display: none;
+}
+
+@media (min-width: 1440px) {
+  .scroll-ladder {
+    display: block;
+    position: fixed;
+    left: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 30;
+    font-family: Oswald, Arial Narrow, sans-serif;
+  }
+
+  .scroll-ladder-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    padding: 8px 4px;
+    list-style: none;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: transparent;
+    box-shadow: none;
+    transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease, padding 180ms ease;
+  }
+
+  .scroll-ladder:hover .scroll-ladder-card,
+  .scroll-ladder:focus-within .scroll-ladder-card {
+    padding: 8px 6px 8px 6px;
+    border-color: rgba(11, 31, 58, 0.12);
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 14px 32px rgba(11, 31, 58, 0.16);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+
+  .scroll-ladder-link {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    min-height: 22px;
+    padding: 3px 2px;
+    color: #0b1f3a;
+    text-decoration: none;
+    border-radius: 6px;
+  }
+
+  .scroll-ladder-link:focus-visible {
+    outline: 2px solid #c6a15b;
+    outline-offset: 1px;
+  }
+
+  .scroll-ladder-tick {
+    display: block;
+    width: 14px;
+    height: 2px;
+    flex: 0 0 auto;
+    border-radius: 999px;
+    background: #8ea0b5;
+    box-shadow: 0 0 0 1px rgba(11, 31, 58, 0.28);
+    transition: width 180ms ease, background 180ms ease, box-shadow 180ms ease;
+  }
+
+  .scroll-ladder-link.is-active .scroll-ladder-tick {
+    width: 20px;
+    background: #c6a15b;
+    box-shadow: 0 0 0 1px rgba(167, 132, 63, 0.35);
+  }
+
+  .scroll-ladder-label {
+    display: block;
+    max-width: 0;
+    margin-left: 0;
+    overflow: hidden;
+    opacity: 0;
+    color: #0b1f3a;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: max-width 180ms ease, margin-left 180ms ease, opacity 140ms ease;
+  }
+
+  .scroll-ladder:hover .scroll-ladder-label,
+  .scroll-ladder:focus-within .scroll-ladder-label {
+    max-width: 148px;
+    margin-left: 6px;
+    opacity: 1;
+  }
+
+  .scroll-ladder-link.is-active .scroll-ladder-label {
+    color: #8a6a2f;
+  }
+
+  .scroll-ladder-link:hover .scroll-ladder-label,
+  .scroll-ladder-link:focus-visible .scroll-ladder-label {
+    color: #0b1f3a;
+  }
+}
+
+@media (min-width: 1440px) and (prefers-reduced-motion: reduce) {
+  .scroll-ladder-card,
+  .scroll-ladder-tick,
+  .scroll-ladder-label {
+    transition: none;
+  }
+}
